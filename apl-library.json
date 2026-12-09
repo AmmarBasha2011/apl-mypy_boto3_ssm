@@ -1,20 +1,20 @@
 {
-  "name": "mypy_boto3_ssm",
-  "package": "mypy-boto3-ssm",
-  "version": "1.0.0",
-  "title": "مكتبة mypy_boto3_ssm — مكتبة mypy_boto3_ssm للغة APL للغة APL",
-  "description": "مكتبة mypy_boto3_ssm للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_ssm.",
-  "entry": "mypy_boto3_ssm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mypy-boto3-ssm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mypy_boto3_ssm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_ssm"
+ "name": "mypy_boto3_ssm",
+ "package": "mypy-boto3-ssm",
+ "version": "1.0.0",
+ "title": "مكتبة mypy_boto3_ssm للغة APL",
+ "description": "مكتبة mypy_boto3_ssm للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_ssm.",
+ "entry": "mypy_boto3_ssm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mypy-boto3-ssm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mypy_boto3_ssm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_ssm"
 }
